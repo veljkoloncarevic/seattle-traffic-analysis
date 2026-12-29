@@ -43,6 +43,26 @@ SRP_RAW_DIR=tests/synth SRP_OUT_DIR=tests/synth_out python run_all.py
 | `04_forecast.py` | `04_point_metrics.csv`, `04_forecast_*.npz`, `04_feature_importance_*.csv` | Persistence, dry-reference and LightGBM (one model across all sensors) at 15 and 30 min; MAE/RMSE split by wet and dry |
 | `05_dependence.py` | `05_residual_dependence.csv`, `05_warning_metrics.csv`, `05_bootstrap_brier_vs_joint.csv`, `05_probs_*.csv` | Residual correlations (adjacent vs. non-adjacent, wet vs. dry), PC1 share, variance inflation of the network sum; warning skill for point / independent (shuffled) / joint / joint-by-weather / low-rank Gaussian / direct classifier; day-block bootstrap CIs |
 
+## Confirmatory cross-validation (`confirmation/`)
+
+Six two-month test folds over 2015, run with the unmodified pipeline above.
+
+| File | Content |
+|---|---|
+| `PROTOCOL.md` | Primary and secondary outcomes and success criterion, written before any fold was run |
+| `run_folds.py` | Refits steps 3-5 in each fold |
+| `analyze.py` | Pooled results, with and without the November-December fold |
+| `results/` | Per-fold forecast probabilities and reports |
+| `confirmation_results.json` | Output of `analyze.py` |
+
+```bash
+python confirmation/analyze.py              # from the included results; no raw data needed
+python run_all.py --to 2                    # needed once before refitting the folds
+python confirmation/run_folds.py WORKDIR    # refits all folds; overwrites results/
+```
+
+If `outputs/` holds a full main run, `analyze.py` also checks that fold 6 reproduces it.
+
 ## 4. How to read step 5
 
 - `variance_inflation_sum` measures how much an independence assumption understates
