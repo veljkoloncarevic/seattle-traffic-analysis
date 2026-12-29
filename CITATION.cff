@@ -10,6 +10,17 @@ authors:
     given-names: "Veljko"
     affiliation: "Faculty of Technical Sciences Čačak, University of Kragujevac"
     orcid: "https://orcid.org/0009-0007-4296-2709"
+  - family-names: "Milošević"
+    given-names: "Danijela"
+    affiliation: "Faculty of Technical Sciences Čačak, University of Kragujevac"
+    orcid: "https://orcid.org/0000-0002-4763-7012"
+  - family-names: "Jovanović"
+    given-names: "Željko"
+    affiliation: "Faculty of Technical Sciences Čačak, University of Kragujevac"
+    orcid: "https://orcid.org/0000-0001-5401-8634"
+  - family-names: "Gao"
+    given-names: "Wei"
+    affiliation: "School of Civil Engineering and Transportation, Northeast Forestry University"
 keywords:
   - traffic forecasting
   - early warning
