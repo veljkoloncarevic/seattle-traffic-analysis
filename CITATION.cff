@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "Seattle traffic analysis: network-level degradation warnings under rain"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/veljkoloncarevic/seattle-traffic-analysis"
+authors:
+  - family-names: "Lončarević"
+    given-names: "Veljko"
+    affiliation: "Faculty of Technical Sciences Čačak, University of Kragujevac"
+    orcid: "https://orcid.org/0009-0007-4296-2709"
+keywords:
+  - traffic forecasting
+  - early warning
+  - uncertainty quantification
+  - error dependence
+  - rainfall

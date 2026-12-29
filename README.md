@@ -63,6 +63,12 @@ python confirmation/run_folds.py WORKDIR    # refits all folds; overwrites resul
 
 If `outputs/` holds a full main run, `analyze.py` also checks that fold 6 reproduces it.
 
+## Supplementary analysis (`supplementary/`)
+
+`python supplementary/supplementary_analysis.py` needs the `outputs/` of a full main run. It
+draws the paper's figures into `supplementary/figures/` and writes `supplementary_results.json`
+(included): dry-weather comparisons, wet-minus-dry contrasts and residual statistics.
+
 ## 4. How to read step 5
 
 - `variance_inflation_sum` measures how much an independence assumption understates
@@ -86,3 +92,8 @@ If `outputs/` holds a full main run, `analyze.py` also checks that fold 6 reprod
   with Prof. Gao. Eqs. 3–5 are implemented as described in the paper text (see the
   docstring in `03_targets.py`). This is an approximation, not a reproduction.
 - Holidays are not removed from the dry reference.
+
+## Citation and license
+
+Cite this repository with the metadata in `CITATION.cff`. The code is released under the MIT
+license (`LICENSE`). The Seattle loop and NOAA data are not included and keep their own terms.
